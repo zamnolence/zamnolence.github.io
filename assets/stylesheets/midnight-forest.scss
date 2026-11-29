@@ -1,0 +1,35 @@
+/*-- scss:defaults --*/
+$body-bg: #0C160F;
+$body-color: #F5F1E8;
+$primary: #A3C4A8;
+$secondary: #A7B5A8;
+$link-color: #C5AE82;
+$link-hover-color: #C5A8D4;
+$border-color: #304537;
+$card-bg: #15271B;
+$input-bg: #15271B;
+$input-color: #F5F1E8;
+$input-border-color: #304537;
+$navbar-bg: #0C160F;
+$navbar-fg: #F5F1E8;
+$navbar-hl: #C5AE82;
+$footer-bg: #0C160F;
+$footer-fg: #A7B5A8;
+$code-bg: #15271B;
+$code-color: #C5A8D4;
+$font-family-sans-serif: "Inter", "Segoe UI", sans-serif;
+$headings-font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+$headings-font-weight: 500;
+
+/*-- scss:rules --*/
+body {
+  --site-bg: #0C160F;
+  --site-surface: #15271B;
+  --site-text: #F5F1E8;
+  --site-muted: #A7B5A8;
+  --site-button: #A3C4A8;
+  --site-button-text: #062606;
+  --site-gold: #C5AE82;
+  --site-purple: #C5A8D4;
+  --site-border: #304537;
+}

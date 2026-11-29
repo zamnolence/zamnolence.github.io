@@ -1,5 +1,63 @@
-/* css styles */
-
-.badge {
-  font-size: 1.5em;
+/* Shared details; palette variables are supplied by the active Quarto theme. */
+body { line-height: 1.7; }
+body.quarto-light { color-scheme: light; }
+body.quarto-dark { color-scheme: dark; }
+h1, h2, h3 { color: var(--site-text); }
+h2 { border-bottom-color: var(--site-border); padding-bottom: .45rem; }
+a { text-underline-offset: .2em; }
+a:hover { color: var(--site-purple); }
+.navbar { border-bottom: 1px solid var(--site-border); }
+.navbar .nav-link, .navbar .quarto-color-scheme-toggle { color: var(--site-text); }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: var(--site-gold); }
+.quarto-color-scheme-toggle { padding: .65rem; }
+.nav-footer { color: var(--site-muted); border-top-color: var(--site-border); }
+.subtitle, .text-secondary, .listing-date, .listing-description,
+.quarto-listing-category, .nav-footer a { color: var(--site-muted) !important; }
+.card, div.callout {
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: .35rem;
+  box-shadow: none;
 }
+div.callout.callout-style-default { border-left: 3px solid var(--site-gold); }
+div.callout.callout-style-default > .callout-header {
+  background: var(--site-surface);
+  color: var(--site-text);
+  border-bottom: 1px solid var(--site-border);
+}
+.card-title, .listing-title { color: var(--site-text); }
+.card:hover { border-color: var(--site-gold); }
+.btn-primary, div.quarto-about-solana .about-links .about-link {
+  background: var(--site-button);
+  color: var(--site-button-text);
+  border: 1px solid var(--site-button);
+  border-radius: .25rem;
+}
+.btn-primary:hover, div.quarto-about-solana .about-links .about-link:hover {
+  background: var(--site-purple);
+  color: var(--site-bg);
+  border-color: var(--site-purple);
+}
+.table {
+  --bs-table-color: var(--site-text);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--site-border);
+  --bs-table-hover-bg: var(--site-surface);
+  --bs-table-hover-color: var(--site-text);
+  --bs-table-striped-bg: var(--site-surface);
+  --bs-table-striped-color: var(--site-text);
+}
+.badge { font-size: 1.5em; }
+.badge.bg-light {
+  background: var(--site-surface) !important;
+  color: var(--site-text);
+  border: 1px solid var(--site-border);
+}
+.form-control, .form-select, .input-group-text {
+  background-color: var(--site-surface);
+  color: var(--site-text);
+  border-color: var(--site-border);
+}
+.form-control::placeholder { color: var(--site-muted); opacity: 1; }
+:focus-visible { outline: 2px solid var(--site-gold); outline-offset: 3px; }
+::selection { background: var(--site-purple); color: var(--site-bg); }

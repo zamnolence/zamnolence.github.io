@@ -14,8 +14,6 @@ website:
   back-to-top-navigation: true
   page-footer:
     border: true
-    background: dark
-    foreground: light
     left: |
       © Copyright 2026, [Sam Wiwatanapataphee](https://zamnolence.github.io){target="_blank" rel="noopener noreferrer"}
     right: |
@@ -54,8 +52,8 @@ website:
 format:
   html:
     theme:
-      - minty
-      - brand
+      light: [cosmo, assets/stylesheets/heritage-ivory.scss]
+      dark: [cosmo, assets/stylesheets/midnight-forest.scss]
     css: assets/stylesheets/styles.css
     include-in-header:
       text: |

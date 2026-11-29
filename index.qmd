@@ -10,7 +10,7 @@ format:
 about:
   id: my-about
   template: solana
-  image: /assets/images/me-0-crop.jpg
+  image: /assets/images/self.PNG
   image-width: 9em
   image-shape: round
   links:
@@ -59,9 +59,9 @@ My work combines interdisciplinary research with inclusive, project-based teachi
 ::: {style="font-size: 1.1em;"}
 | | |
 |:--------------|----:|
-| **Associate Lecturer**<br><span style="color: #979797;">Teaching and researching in the AI & Data Science Discipline, School of EECMS; supervising over 30 undergraduate and postgraduate students across multiple disciplines; delivering Joint Education Program teaching at Yanshan University, China</span> | 2026 - Present |
-| **Sessional Academic**<br><span style="color: #979797;">Delivered tutorials, workshops, and computational labs in mathematics, statistics, finance, and data science; lectured in Economics and Supply Chain Modelling and Optimization at Yanshan University through the Joint Education Program<br></span> | 2023 - 2025 |
-| **Research Intern**<br><span style="color: #979797;">Conducted finite element modelling of bridge structural stability, contributing to a 2019 publication and ARC Linkage Project LP160100528 under Professor Yong Wu.</span> | Feb - Nov 2018 |
+| **Associate Lecturer**<br><span class="text-secondary">Teaching and researching in the AI & Data Science Discipline, School of EECMS; supervising over 30 undergraduate and postgraduate students across multiple disciplines; delivering Joint Education Program teaching at Yanshan University, China</span> | 2026 - Present |
+| **Sessional Academic**<br><span class="text-secondary">Delivered tutorials, workshops, and computational labs in mathematics, statistics, finance, and data science; lectured in Economics and Supply Chain Modelling and Optimization at Yanshan University through the Joint Education Program<br></span> | 2023 - 2025 |
+| **Research Intern**<br><span class="text-secondary">Conducted finite element modelling of bridge structural stability, contributing to a 2019 publication and ARC Linkage Project LP160100528 under Professor Yong Wu.</span> | Feb - Nov 2018 |
 
 : {.borderless .hover}
 :::
@@ -74,7 +74,7 @@ My work combines interdisciplinary research with inclusive, project-based teachi
 ::: {style="font-size: 1.1em;"}
 | | |
 |:----------------|----:|
-| **Research Intern**<br><span style="color: #979797;">Applied statistical and actuarial modelling to motor insurance retention, policy renewals, and risk exposure;<br>Developed interactive Tableau dashboards for underwriting, claims, and financial performance.</span> | Dec 2018 - Feb 2019 |
+| **Research Intern**<br><span class="text-secondary">Applied statistical and actuarial modelling to motor insurance retention, policy renewals, and risk exposure;<br>Developed interactive Tableau dashboards for underwriting, claims, and financial performance.</span> | Dec 2018 - Feb 2019 |
 
 : {.borderless .hover}
 :::
@@ -84,9 +84,9 @@ My work combines interdisciplinary research with inclusive, project-based teachi
 
 | Teaching unit | Role | Campus |
 |:--------------|:-----|:-------|
-| [STAT2005 Computer Simulation](/_book/) | Unit coordinator & lecturer | Curtin, Bentley |
+| [STAT2005 Computer Simulation](https://zamnolence.github.io/_book/) | Unit coordinator & lecturer | Curtin, Bentley |
 | COMP6009 Search and Logic Approaches in Machine Learning | Lecturer | Curtin, Bentley |
-| [05115130 Supply Chain Modelling and Optimization](/scmo_book/) | Lecturer | Yanshan University |
+| [05115130 Supply Chain Modelling and Optimization](https://zamnolence.github.io/scmo_book/) | Lecturer | Yanshan University |
 | [05115120 Economics](https://github.com/zamnolence/Economics-at-YSU) | Lecturer | Yanshan University |
 
 : {.hover}
@@ -107,9 +107,9 @@ My 2026 supervision spans four project units and the 2026/2027 SAE Summer Intern
 
 | | |
 |:----------------------------------|----:|
-| **_Ph.D._ in Mathematics and Statistics**<br>*Curtin University, Australia*<br><span style="color: #979797;">*RTP Scholarship Recipient*<br>**Thesis:** *Blockchain-based Renewable Energy Trading and Storage Optimisation*</span> | 2022 - 2025 |
+| **_Ph.D._ in Mathematics and Statistics**<br>*Curtin University, Australia*<br><span class="text-secondary">*RTP Scholarship Recipient*<br>**Thesis:** *Blockchain-based Renewable Energy Trading and Storage Optimisation*</span> | 2022 - 2025 |
 | **_Master_ of Data Science** (*Distinction*)<br>*The University of Western Australia, Australia* | 2019 - 2021 |
-| **_Bachelor_ of Science** (*Actuarial Science*)<br>*Curtin University, Australia*<br><span style="color: #979797;">Actuaries Institute Foundation Program subject exemptions<br>• CT1 Financial Mathematics;<br>• CB1 Business Finance;<br>• CS1 Actuarial Statistics<br>• CB2 Business Economics;<br>• CM2 Financial Engineering & Loss Reserving</span> | 2016 - 2018 |
+| **_Bachelor_ of Science** (*Actuarial Science*)<br>*Curtin University, Australia*<br><span class="text-secondary">Actuaries Institute Foundation Program subject exemptions<br>• CT1 Financial Mathematics;<br>• CB1 Business Finance;<br>• CS1 Actuarial Statistics<br>• CB2 Business Economics;<br>• CM2 Financial Engineering & Loss Reserving</span> | 2016 - 2018 |
 
 : {.borderless .hover}
 
@@ -165,14 +165,14 @@ I use Python, R, MATLAB, ANSYS, and Tableau for scientific computing and analyti
 
 ## {{< iconify octicon:beaker-24 >}} Research & Publications
 
-My principal Fields of Research are **4611 (Machine Learning)** and **4901 (Applied Mathematics)**. My interests include:
+FoR: **4611 (Machine Learning)** and **4901 (Applied Mathematics)**. My interests include:
 
 - **Machine learning & predictive analytics:** AI-driven forecasting, predictive modelling, and intelligent decision-support systems.
 - **Applied mathematics & optimisation:** computational modelling, mathematical optimisation, and uncertainty quantification.
 - **Financial mathematics & risk analytics:** multifractal time-series analysis, financial forecasting, and quantitative risk modelling.
 - **Sustainable energy & industrial systems:** data-driven modelling and optimisation of renewable energy systems, battery storage, wastewater treatment, and biogas production.
 
-I contribute to the ARC Discovery Project [DP230102079: Development of a novel best approximation theory with applications](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP230102079) (Curtin Project ID: RES65762).
+I currently contribute to the ARC Discovery Project [DP230102079: Development of a novel best approximation theory with applications](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP230102079) (Curtin Project ID: RES65762).
 
 | Year | Publication |
 |:---:|-------------|
