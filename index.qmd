@@ -1,7 +1,7 @@
 ---
 title: "Sam Wiwatanapataphee (she/her)"
-subtitle: | 
-        PhD (Maths & Stats), lecturer, and data scientist
+subtitle: |
+        PhD (Mathematics & Statistics), lecturer, and researcher
 image: /assets/images/image.png
 format:
   html:
@@ -15,10 +15,10 @@ about:
   image-shape: round
   links:
     - text: '{{< iconify fa7-solid:envelope >}} Email'
-      href: mailto:dwiwat97@gmail.com
+      href: mailto:doungporn.wiwatanapataphee@curtin.edu.au
       aria-label: Envelope logo for email
     - text: '{{< iconify lucide:university >}} Curtin Profile'
-      href: https://staffportal.curtin.edu.au/staff/profile/view/sam-wiwatanapataphee-0f5d3774/
+      href: https://profiles.curtin.edu.au/39423-sam-wiwatanapataphee
       aria-label: Curtin Staff Profile
       target: _blank
     - text: '{{< iconify fa7-brands:orcid title="ORCID logo" label="ORCID logo" >}} ORCID'
@@ -46,9 +46,9 @@ about:
 :::: {.about-body}
 
 
-I am a lecturer and researcher in AI & data science specialising in data-driven optimisation and computer simulation using Python, R, and MATLAB. I completed a PhD in Mathematics and Statistics with research spanning fractional differential equations, space–time modelling, and blockchain-based smart grid systems.
+I am a PhD-qualified lecturer and researcher in AI, data science, and applied mathematics at Curtin University in Perth, Western Australia. I specialise in data-driven optimisation, modelling, and simulation, using Python, R, MATLAB, and ANSYS.
 
-Currently, I focus on fostering an inclusive, project-based learning environment that connects mathematical and statistical theory with real-world applications that highlight sustainability and responsible decision-making.
+My work combines interdisciplinary research with inclusive, project-based teaching that connects theory with real-world applications. I develop industry-informed and sustainability-focused [teaching materials](teaching.qmd), and conduct research in computational modelling, optimisation, and AI.
 
 
 ## {{< iconify octicon:briefcase-24 >}} Work Experience
@@ -59,9 +59,9 @@ Currently, I focus on fostering an inclusive, project-based learning environment
 ::: {style="font-size: 1.1em;"}
 | | |
 |:--------------|----:|
-| **Associate Lecturer**<br><span style="color: #979797;">I'm currently teaching the unit *Computer Simulation* (onshore), *Economics* (offshore), and *Supply Chain Modelling and Optimisation* (offshore) and supervising 12 UG/MS students</span> | 2026 - Present |
-| **Sessional Academic**<br><span style="color: #979797;">Teaching and tutoring 600+ UG students onshore and offshore across nine units in mathematics, statistics, data science, and actuarial science<br></span> | 2023 - 2025 |
-| **Research Assistant**<br><span style="color: #979797;">Solving DEs with FEM for bridge structural analysis<br> Output was published in 2019.</span> | Feb - Nov 2018 |
+| **Associate Lecturer**<br><span style="color: #979797;">Teaching and researching in the AI & Data Science Discipline, School of EECMS; supervising over 30 undergraduate and postgraduate students across multiple disciplines; delivering Joint Education Program teaching at Yanshan University, China</span> | 2026 - Present |
+| **Sessional Academic**<br><span style="color: #979797;">Delivered tutorials, workshops, and computational labs in mathematics, statistics, finance, and data science; lectured in Economics and Supply Chain Modelling and Optimization at Yanshan University through the Joint Education Program<br></span> | 2023 - 2025 |
+| **Research Intern**<br><span style="color: #979797;">Conducted finite element modelling of bridge structural stability, contributing to a 2019 publication and ARC Linkage Project LP160100528 under Professor Yong Wu.</span> | Feb - Nov 2018 |
 
 : {.borderless .hover}
 :::
@@ -74,19 +74,42 @@ Currently, I focus on fostering an inclusive, project-based learning environment
 ::: {style="font-size: 1.1em;"}
 | | |
 |:----------------|----:|
-| **Intern Analyst**<br><span style="color: #979797;">Conducted advanced statistical research on motor insurance risk, customer retention, and renewal rates;<br>Developed Tableau dashboards for KPI monitoring and insights.</span> | 2018 - 2019 |
+| **Research Intern**<br><span style="color: #979797;">Applied statistical and actuarial modelling to motor insurance retention, policy renewals, and risk exposure;<br>Developed interactive Tableau dashboards for underwriting, claims, and financial performance.</span> | Dec 2018 - Feb 2019 |
 
 : {.borderless .hover}
 :::
 :::
 
+## {{< iconify hugeicons:teacher >}} Teaching & Supervision
+
+| Teaching unit | Role | Campus |
+|:--------------|:-----|:-------|
+| [STAT2005 Computer Simulation](/_book/) | Unit coordinator & lecturer | Curtin, Bentley |
+| COMP6009 Search and Logic Approaches in Machine Learning | Lecturer | Curtin, Bentley |
+| [05115130 Supply Chain Modelling and Optimization](/scmo_book/) | Lecturer | Yanshan University |
+| [05115120 Economics](https://github.com/zamnolence/Economics-at-YSU) | Lecturer | Yanshan University |
+
+: {.hover}
+
+My 2026 supervision spans four project units and the 2026/2027 SAE Summer Internship, with 31 students in total: 12 in Semester 1, 18 in Semester 2, and one summer intern.
+
+| Project | Level | Students |
+|:--------|:------|---------:|
+| MATH3004 Industrial Project | Undergraduate | 8 |
+| MATH6001 Mathematics Masters Project | Postgraduate | 2 |
+| MATH6004 Industrial Engineering Masters Project | Postgraduate | 4 |
+| COMP6019 Predictive Analytics Project | Postgraduate | 16 |
+| 2026/2027 SAE Summer Internship | Undergraduate | 1 |
+
+: {.borderless .hover}
+
 ## {{< iconify octicon:mortar-board-24 >}} Education {.education}
 
 | | |
 |:----------------------------------|----:|
-| **_Ph.D._ in Mathematics and Statistics**<br>*Curtin Univerity, Australia*<br><span style="color: #979797;">*RTP Scholarship Recipient*<br>**Thesis:** *Blockchain-based Renewable Energy Trading and Storage Optimisation*</span> | 2025 |
-| **_Master_ of Data Science** (*Distinction*)<br>*The University of Western Australia, Australia* | 2021 |
-| **_Bachelor_ of Science** (*Actuarial Science*)<br>*Curtin University, Australia*<br><span style="color: #979797;">Actuaries Institute Australia's Foundation program<br>• CT1 Financial Mathematics;<br>• CB1 Business Finance;<br>• CS1 Actuarial Statistics<br>• CB2 Business Economics;<br>• CM2 Financial Engineerng & Loss Reserving</span> | 2018 |
+| **_Ph.D._ in Mathematics and Statistics**<br>*Curtin University, Australia*<br><span style="color: #979797;">*RTP Scholarship Recipient*<br>**Thesis:** *Blockchain-based Renewable Energy Trading and Storage Optimisation*</span> | 2022 - 2025 |
+| **_Master_ of Data Science** (*Distinction*)<br>*The University of Western Australia, Australia* | 2019 - 2021 |
+| **_Bachelor_ of Science** (*Actuarial Science*)<br>*Curtin University, Australia*<br><span style="color: #979797;">Actuaries Institute Foundation Program subject exemptions<br>• CT1 Financial Mathematics;<br>• CB1 Business Finance;<br>• CS1 Actuarial Statistics<br>• CB2 Business Economics;<br>• CM2 Financial Engineering & Loss Reserving</span> | 2016 - 2018 |
 
 : {.borderless .hover}
 
@@ -94,12 +117,11 @@ Currently, I focus on fostering an inclusive, project-based learning environment
 
 ## {{< iconify octicon:tools-24 >}} Technical Skills
 
-I work in quantitative analysis, statistical modelling, and actuarial methods, supported by experience in data analytics, technical development, and teaching.
+I use Python, R, MATLAB, ANSYS, and Tableau for scientific computing and analytics, alongside web development, database, and academic teaching tools.
 
 <span class="badge rounded-pill bg-light">{{< iconify devicon:python title="Python" label="Python" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify fa7-brands:r-project title="R" label="R" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify devicon:matlab title="MATLAB" label="MATLAB" >}}</span>
-<span class="badge rounded-pill bg-light">{{< iconify devicon:visualbasic title="VB" label="VB" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify devicon:git title="Git" label="Git" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify file-icons:latex title="LaTeX" label="LaTeX" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify material-icon-theme:quarto title="Quarto" label="Quarto" >}}</span>
@@ -107,7 +129,7 @@ I work in quantitative analysis, statistical modelling, and actuarial methods, s
 <span class="badge rounded-pill bg-light">{{< iconify devicon:html5-wordmark title="HTML5" label="HTML5" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify devicon:css title="CSS" label="CSS" >}}</span>
 <span class="badge rounded-pill bg-light">{{< iconify devicon:javascript title="JS" label="JS" >}}</span>
-<span class="badge rounded-pill bg-light">{{< iconify devicon:linux title="linux" label="linux" >}}</span>
+<span class="badge rounded-pill bg-light">{{< iconify devicon:linux title="Linux" label="Linux" >}}</span>
 
 
 
@@ -129,42 +151,59 @@ I work in quantitative analysis, statistical modelling, and actuarial methods, s
 
 - Curriculum design in economics and optimisation; coordination of academic units
 - Delivered tutorials, workshops, and mentored students on applied projects
-- Experienced with LMS platforms (Blackboard, Moodle) and modern quantitative pedagogy
+- Experienced with LMS platforms (Blackboard, Canvas) and modern quantitative pedagogy
 :::
 
 ::: {.callout-tip icon="false"}
-### <span style="font-size: 1.5em; margin-left: 1em;">{{< iconify material-symbols:code >}} Techinal & Development </span>
+### <span style="font-size: 1.5em; margin-left: 1em;">{{< iconify material-symbols:code >}} Technical & Development </span>
 
 - Web development: HTML, CSS, JavaScript
-- Tools & environments: Git, Unix/Linux
+- Databases, tools & environments: MySQL, Git, Shell/Unix
+- Scientific computing and visualisation: ANSYS and Tableau
 - Scientific writing and documentation using LaTeX
 :::
 
 ## {{< iconify octicon:beaker-24 >}} Research & Publications
 
-My research focuses on integrating mathematical, statistical, and computational methods to address real‑world sustainability challenges, in particular:
+My principal Fields of Research are **4611 (Machine Learning)** and **4901 (Applied Mathematics)**. My interests include:
 
-- Multifractal Models for Financial Time Series
-- Optimisation of Battery Storage Systems using Big Data from Smart Grids 
-- ML for Predictive Maintenance in Sustainable Wind and Solar Systems
-- AI-Based Financial Risk Management under Market Volatility
+- **Machine learning & predictive analytics:** AI-driven forecasting, predictive modelling, and intelligent decision-support systems.
+- **Applied mathematics & optimisation:** computational modelling, mathematical optimisation, and uncertainty quantification.
+- **Financial mathematics & risk analytics:** multifractal time-series analysis, financial forecasting, and quantitative risk modelling.
+- **Sustainable energy & industrial systems:** data-driven modelling and optimisation of renewable energy systems, battery storage, wastewater treatment, and biogas production.
+
+I contribute to the ARC Discovery Project [DP230102079: Development of a novel best approximation theory with applications](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP230102079) (Curtin Project ID: RES65762).
 
 | Year | Publication |
 |:---:|-------------|
-| 2026 | Sawangtong, W., Wiwatanataphee, D. & Sawangtong, P. Extended Caputo Space–Fractional Black–Scholes Equation with Scale-Dependent Diffusion. AIMS Mathmatics, 2026, 11(3): 7468-7496. [https://doi.org/10.3934/math.2026306](https://www.aimspress.com/article/doi/10.3934/math.2026306) | 
+| 2026 | Sawangtong, W., Wiwatanataphee, D. & Sawangtong, P. Extended Caputo Space–Fractional Black–Scholes Equation with Scale-Dependent Diffusion. AIMS Mathematics, 2026, 11(3): 7468-7496. [https://doi.org/10.3934/math.2026306](https://www.aimspress.com/article/doi/10.3934/math.2026306) |
+| 2026 | Wiwatanapataphee, D. & Wu, Y.H. Atangana–Baleanu Fractional Impulsive Optimal Control of a Plant–Pest–Predator System. ICMA-MU 2026 Book of Conference Proceedings. **Accepted for publication.** |
 | 2025 | Wiwatanapataphee, D., Wu, Y., Sawangtong, W. & Sawangtong, P. Modeling Anomalous Diffusion and Volatility in the Australian National Electricity Market Using a Space-Fractional Black-Scholes Framework[J]. AIMS Mathematics, 2025, 10(5): 12388-12420. [https://doi.org/10.3934/math.2025560](https://doi.org/10.3934/math.2025560) |
-| 2019 | Wiwatanapataphee, D., Khajohnsaksumeth, N. & Wu, Y.H. Effect of Beam Joinery on Bridge Structural Stability. Advanced Differential Equation 2019, 225 (2019). [https://doi.org/10.1186/s13662-019-2158-5](https://doi.org/10.1186/s13662-019-2158-5) |
-| **Date** | **Conference** |
+| 2019 | Wiwatanapataphee, D., Khajohnsaksumeth, N. & Wu, Y.H. Effect of Beam Joinery on Bridge Structural Stability. Advances in Difference Equations 2019, 225 (2019). [https://doi.org/10.1186/s13662-019-2158-5](https://doi.org/10.1186/s13662-019-2158-5) |
+: {.hover}
+
+### Conference Talks
+
+| Date | Conference |
+|:-----|:-----------|
+| 17–19 Dec 2026 | **Upcoming:** “Atangana–Baleanu Fractional Impulsive Optimal Control of a Plant–Pest–Predator System” at ICMA-MU 2026, Kasetsart University, Bangkok, Thailand. |
+| 1–4 Dec 2026 | **Upcoming:** “Towards Non-Intrusive Assessment of Fluids Beneath Intact Offshore Well Plugs: Initial Flow and Acoustic-Elastic Modelling Results” at AustMS 2026, The University of Western Australia, Perth, WA. |
 | 2-6 Feb 2025 | Gave a talk on the topic of "Fractional Black-Scholes Model for Pricing Derivatives in the Australian Electricity Market" at ANZIAM 2025 Conference, Pacific Bay Resort, Coffs Harbour, NSW. |
 | 16-18 Dec 2018 | Gave a talk on the topic of "Effect of beam joinery on bridge structural stability" at ICMA-MU 2018: The 2018 International Conference in Mathematics and Applications, The Century Park Hotel, Bangkok, Thailand. |
 
 : {.hover}
 
+## {{< iconify lucide:university >}} Academic Service & Recognition
+
+- **Industry Expert in Residence Pilot Program 2026:** integrated industry-informed sustainability perspectives into teaching through assessments, student projects, and a summer internship, reaching 638 students across four Curtin campuses. Achieved second place in the program's awards. [Project webpage](https://w2e-algo.github.io/).
+- **School Incident Response Team:** serve as a Fire Warden, First Aider, and Mental Health First Aider, supporting workplace safety, emergency preparedness, and staff wellbeing.
+- **Diversity, Inclusion and Belonging:** contribute to the School's committee through the Gender Equity Subgroup. Completed LGBTQIA+ Ally Training (Level 1) and Hidden Disabilities Sunflower Training.
+
 ## {{< iconify tabler:certificate >}} Certificates
 
 | | | |
 |--:|:------------|----------:|
-| 2026 | Provide First Aid<br>First Aid for Mental Health | St John Ambulance Western Australia |
+| 2026 | Provide First Aid<br>Mental Health First Aid | St John Ambulance Western Australia |
 | 2026 | Emergency Fire Warden | ALCAN Fire Safety |
 | 2024 | AI Intensive Bootcamp | VP Akkodis Academy Australia |
 | 2018 | Statistical Tools for Risk Modelling | Thammasat University |
